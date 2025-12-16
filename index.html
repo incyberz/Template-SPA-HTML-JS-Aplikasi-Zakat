@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Logic Challenge – Aplikasi Zakat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Logic Challenge – Aplikasi Zakat</h1>
+      <p>UAS Matematika Logika</p>
+
+      <nav>
+        <button onclick="showPage('kalkulator')">Kalkulator</button>
+        <button onclick="showPage('infografis')">Panduan</button>
+        <button onclick="showPage('hukum')">Hukum</button>
+        <button onclick="showPage('dalil')">Dalil</button>
+        <button onclick="showPage('tabel')">Tabel Kebenaran</button>
+        <button onclick="showPage('algoritma')">Algoritma</button>
+        <button onclick="showPage('tentang')" class="active">About</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Tentang App -->
+      <section id="tentang" class="active">
+        <h2>Tentang Aplikasi</h2>
+        <p>
+          Aplikasi ini dibuat sebagai bagian dari
+          <strong>UAS Matematika Logika</strong>
+          dengan tujuan mengimplementasikan konsep logika proposisional dan
+          aljabar Boolean dalam studi kasus penentuan zakat.
+        </p>
+
+        <h3>Data Pembuat</h3>
+        <div>
+          <div class="img-profil">🧑‍🎓</div>
+        </div>
+        <ul>
+          <li>Nama Mahasiswa :</li>
+          <li>NIM :</li>
+          <li>Kelas :</li>
+          <li>Level Challenge :</li>
+        </ul>
+        <hr />
+        <h4>Info Dosen</h4>
+        <div>
+          <div class="img-profil">🧑‍💼</div>
+        </div>
+        <ul>
+          <li>Dosen : Iin Sholihin, M.Kom</li>
+          <li>NIDN : 5943765666130312</li>
+          <li>
+            Link :
+            <a href="https://kangsolihin.web.id">Kang Solihin Personal Web</a>
+          </li>
+        </ul>
+        <div class="note">
+          <strong>Catatan:</strong>
+          <span class="red bold"
+            >Silahkan ubah section ini sesuai desain kalian (bebas)!</span
+          >
+        </div>
+      </section>
+
+      <section id="infografis">
+        <h2>Panduan Infografis</h2>
+        <p>
+          Agar <i>user-friendly</i>, setiap app biasanya dilengkapi dengan
+          infografis, icons, dan emojis. Buatlah infografis untuk
+          <b>Panduan App</b>, semisal gambar ini sesuai fitur kalkulator zakat
+          yang kamu buat, boleh format JPG, Ms.Word (screenshoot), photoshop,
+          corel draw, manual tulis tangan, atau bentuk lainnya.
+        </p>
+        <div class="red bold">Dilarang pakai AI atau Google images! ⚠️</div>
+
+        <img src="infografis.jpg" alt="infografis" />
+      </section>
+
+      <!-- Tabel Kebenaran -->
+      <section id="tabel">
+        <h2>Tabel Kebenaran Zakat</h2>
+        <p>Contoh tabel kebenaran untuk penentuan kewajiban zakat.</p>
+
+        <table>
+          <tr>
+            <th>Islam</th>
+            <th>Penghasilan ≥ Nisab</th>
+            <th>Haul</th>
+            <th>Wajib Zakat</th>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>0</td>
+            <td>1</td>
+            <td>1</td>
+            <td>0</td>
+          </tr>
+        </table>
+
+        <div class="note">
+          <strong>Catatan:</strong>
+          Buat Tabel Kebenaran selain logika pada contoh tabel diatas.
+        </div>
+      </section>
+
+      <!-- Hukum Logika -->
+      <section id="hukum">
+        <h2>Hukum Logika</h2>
+        <p>
+          Hukum-hukum logika yang saya pakai pada perhitungan zakat ini antara
+          lain:
+        </p>
+
+        <ul>
+          <li>
+            <b>Hukum Komutatif</b>
+            <p><i>Implementasi pada</i>: ...</p>
+          </li>
+          <li>
+            <b>Hukum ...</b>
+            <p><i>Implementasi pada</i>: ...</p>
+          </li>
+          <li>
+            <b>Hukum ...</b>
+            <p><i>Implementasi pada</i>: ...</p>
+          </li>
+          <li>
+            <b>Hukum ...</b>
+            <p><i>Implementasi pada</i>: ...</p>
+          </li>
+          <li>
+            <b>Hukum ...</b>
+            <p><i>Implementasi pada</i>: ...</p>
+          </li>
+          <li>dst...</li>
+        </ul>
+      </section>
+
+      <!-- Dalil Logika -->
+      <section id="dalil">
+        <h2>Dalil Zakat</h2>
+        <p>
+          Dalil zakat dan pendapat ulama yang menjadi acuan aplikasi ini antara
+          lain:
+        </p>
+
+        <ul>
+          <li>
+            <b>Dalil Quran</b>
+            <p><i>QS</i> ...</p>
+          </li>
+          <li>
+            <b>Dalil Quran</b>
+            <p><i>QS</i> ...</p>
+          </li>
+          <li>
+            <b>Hadits Nabi</b>
+            <p>... <i>HR. ... (shahih)</i></p>
+          </li>
+          <li>
+            <b>Hadits Nabi</b>
+            <p>... <i>HR. ... (shahih)</i></p>
+          </li>
+          <li>
+            <b>Ijtihad Ulama</b>
+            <p>[Nama Ulama]</p>
+            <p>Perihal: Zakat Penghasilan</p>
+          </li>
+          <li>
+            <b>Ijtihad Ulama</b>
+            <p>[Nama Ulama]</p>
+            <p>Perihal: Zakat Uang Virtual</p>
+          </li>
+          <li>
+            <b>dalil lainnya...</b>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Flowchart -->
+      <section id="algoritma">
+        <h2>Algoritma Hitung Zakat</h2>
+        <p>
+          Algoritma berikut menjelaskan alur logika penentuan kewajiban zakat.
+          Contoh algoritma secara deskriptif:
+        </p>
+
+        <ol>
+          <li>Mulai</li>
+          <li>Apakah beragama Islam?</li>
+          <li>Apakah harta mencapai nisab?</li>
+          <li>Apakah telah mencapai haul?</li>
+          <li>Jika semua YA → Wajib Zakat</li>
+          <li>Jika salah satu TIDAK → Tidak Wajib</li>
+          <li>Selesai</li>
+        </ol>
+        <hr />
+
+        <div class="note">
+          Buatlah algoritma dalam bentuk apapun (flowchart, pseudocode, dll),
+          jika flowchart sebaiknya diubah ke bentuk JPG, dan disertakan di file
+          ini.
+        </div>
+        <p>Contoh</p>
+        <img src="algoritma.jpg" alt="algoritma" />
+      </section>
+
+      <!-- Kalkulator -->
+      <section id="kalkulator">
+        <h2>Kalkulator Zakat</h2>
+        <p>
+          Bagian ini disediakan untuk implementasi logika sesuai level
+          challenge.
+        </p>
+
+        <div class="note">
+          <strong>Fitur ini sengaja dikosongkan.</strong><br />
+          Mahasiswa mengisi sendiri sesuai ketentuan level yang dipilih.
+        </div>
+      </section>
+    </main>
+
+    <footer>UAS Matematika Logika © 2025</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
